@@ -7,3 +7,12 @@ serviceAccountKey.json
 *.log
 .firebase
 .DS_Store
+# security audit: secrets, keys, local databases
+.env.*
+*.pem
+*.p12
+*.jks
+*.keystore
+keystore.properties
+*.db
+*.sqlite
